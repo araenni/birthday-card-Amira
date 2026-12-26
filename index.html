@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berry Sweet Birthday 🍓</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- HALAMAN 1 -->
+  <section class="page active" id="page1">
+    <div class="envelope" onclick="nextPage(2)">
+      <div class="heart-seal">💗</div>
+      <span>Klik untuk membuka</span>
+    </div>
+
+    <h2>Someone has a surprise for you!</h2>
+    <p>Tap the envelope ♡</p>
+  </section>
+
+  <!-- HALAMAN 2 -->
+  <section class="page" id="page2">
+    <div class="bunny">🐰</div>
+
+    <h1>Happy Birthday Amira!</h1>
+
+    <div class="photo-frame" onclick="openPhoto()">
+      <img src="foto.jpg" alt="Birthday photo">
+      <span>Our sweet memories ♡</span>
+    </div>
+
+    <div class="message">
+      <p>
+        Selamat ulang tahun! 🎀<br><br>
+   ❕ happy birthday to youuu ୨ৎ❕
+   Kamu sekaranggg sudaa tuaa jugaaa yaaa, dia dariii aku semogaaa kamu jadi pribadi yg lebih baik dari kemarin, kamu juga makinn dewasa kann? semoga kamu selalu tau mana yg baik dan ngga baik buat kamu, semoga kamu selalu di beri kesehatan, kelancaran, kemudahan, kebahagiaan, rezeki sama allah, semoga tahun sekarang juga bisa lebih baik dari tahun tahun sebelumnya, makin hebat, kuat dan cantik yaaa kamuuu❕! ohh iyaaa maaff belum bisaa kasi apa apaaaa, aku cuma bisa kasii doaa terbaikk buatt kamuuu wkwkwkwk.
+   Mauuu bilang makasiiii jugaa udaaa selaluu adaa buatt akuu, jadi salahhh satuu alesan aku bertahan dan bahagia di dunia inii, aku beruntung punya sahabat kayaa kamuuu? yaa jelasss, beruntung bangettt.
+   Makasiii udah slalu dengar cerita random kuu, makasii udaa bisaa nerimaaa kekurangan akuu, akuu bahagiaa jadi temennyaa kamuuu, semoga kamuu jugaa iyaa selalu bahagia yaa temenan sama akuu.
+   Maaff jugaa belum bisa jadi teman yg baik dan selalu ada buat kamu, maaf kalau aku banyak salah sama kamu, semoga kita selalu bisa temenan teruss yaa, dann semogaaa di harii kamuu ini kamu bisa bahagiaa yaaaa, sekali lagii HAPPY BIRTHDAY 𐙚 ˚ ࣪ ˖꩜ .💞 ❕<br><br>
+
+        WISH U ALL THE BEST! ♡
+      </p>
+    </div>
+
+    <button onclick="nextPage(3)">
+      Next surprise ✨
+    </button>
+  </section>
+
+  <!-- HALAMAN 3 -->
+  <section class="page" id="page3">
+    <h1>Make a wish! 🎂</h1>
+
+    <div class="cake" onclick="blowCandle()">
+      <div class="candle" id="candle">🕯️</div>
+      <div class="cake-body">🍰</div>
+    </div>
+
+    <p id="wishText">Klik lilinnya untuk liiat kejutan!</p>
+
+    <button onclick="nextPage(1)">
+      Ulangi dari awal ♡
+    </button>
+  </section>
+
+  <!-- POPUP FOTO -->
+  <div class="photo-popup" id="photoPopup" onclick="closePhoto()">
+    <div class="popup-content">
+      <img src="foto.jpg" alt="Foto kenangan">
+      <p>Sweet memories with you ♡</p>
+    </div>
+  </div>
+
+  <button class="music-button" onclick="toggleMusic()">
+    🎵 Music
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>

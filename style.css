@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffd9e8, #fff0f6, #ffc9df);
+  font-family: 'Quicksand', sans-serif;
+  color: #c94f83;
+  overflow-x: hidden;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.page.active {
+  display: flex;
+  animation: fadeIn 0.7s ease;
+}
+
+h1, h2 {
+  font-family: 'Fredoka', sans-serif;
+}
+
+h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+h2 {
+  margin-bottom: 5px;
+}
+
+p {
+  line-height: 1.7;
+}
+
+button {
+  border: none;
+  background: #f58ab5;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 30px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 5px 0 #dc6a9a;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #dc6a9a;
+}
+
+/* Amplop */
+.envelope {
+  width: 260px;
+  height: 170px;
+  background: #fff0f5;
+  border: 3px solid #f5a5c5;
+  border-radius: 15px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 15px 30px #d86d9635;
+  animation: floating 2.5s infinite ease-in-out;
+}
+
+.envelope::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-left: 127px solid transparent;
+  border-right: 127px solid transparent;
+  border-top: 80px solid #ffc3da;
+}
+
+.heart-seal {
+  font-size: 40px;
+  z-index: 1;
+}
+
+.envelope span {
+  z-index: 1;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Bunny */
+.bunny {
+  font-size: 75px;
+  animation: floating 2s infinite ease-in-out;
+}
+
+/* Foto */
+.photo-frame {
+  width: 240px;
+  padding: 10px 10px 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px #d56b953d;
+  transform: rotate(-4deg);
+  cursor: pointer;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+.photo-frame:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+.photo-frame img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.photo-frame span {
+  display: block;
+  margin-top: 10px;
+  font-family: 'Fredoka', sans-serif;
+}
+
+/* Pesan */
+.message {
+  max-width: 400px;
+  background: #ffffffbb;
+  padding: 20px;
+  border-radius: 25px;
+  border: 2px dashed #f4a2c3;
+  margin-top: 15px;
+}
+
+/* Kue */
+.cake {
+  cursor: pointer;
+  animation: floating 2s infinite ease-in-out;
+}
+
+.candle {
+  font-size: 70px;
+}
+
+.cake-body {
+  font-size: 130px;
+}
+
+/* Popup foto */
+.photo-popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: #321020b5;
+  z-index: 20;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.photo-popup.show {
+  display: flex;
+}
+
+.popup-content {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 400px;
+  animation: fadeIn 0.3s;
+}
+
+.popup-content img {
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Musik */
+.music-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10;
+}
+
+/* Hati melayang */
+.heart {
+  position: fixed;
+  bottom: -30px;
+  pointer-events: none;
+  animation: rise linear forwards;
+  z-index: 0;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
